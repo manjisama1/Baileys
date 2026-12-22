@@ -12,6 +12,14 @@ See `SocketConfig.recentMessageCache`.
 
 ## Type declaration
 
+### groupReconnectScope?
+
+> `optional` **groupReconnectScope**: `object`
+
+Optional object reused across reconnects of one linked account to retain
+recent group messages and group-status markers. Use a separate object per
+account and discard it on logout or re-pairing.
+
 ### maxMessages?
 
 > `optional` **maxMessages**: `number`
